@@ -1,4 +1,3 @@
-## There are three functions in the hook system
 ### The 'CreateHook' function  
 
 The create hook function has one parameter, the hook (string) which will be created.   
