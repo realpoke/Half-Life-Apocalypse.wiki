@@ -17,7 +17,7 @@ The add hook function requires create hook to be called and has three parameters
 
 
 An example of an add hook would be,   
-`hla.AddHook( "Think", "printHi", function()
+`hla.AddHook( "Think", "printHi", function() )
     print("Hi")
 end`  
 
