@@ -7,6 +7,7 @@ When you are running a hook in the Serverside Environment you must add Server on
 `hla.CreateHookServer( <Type> )`  
 
 
+
 ### The 'CreateHook' function  
 
 The create hook function has one parameter, the hook (string) which will be created.   
@@ -18,6 +19,7 @@ It must be called if you want a type of hook to work. For example,
 `hla.CreateHookClient( "Think" )`  
 `hla.CreateHookServer( "Think" )`
 This would create the think hook so that you are able to use AddHook.  
+
 
 
 ### The 'AddHook' function  
@@ -34,6 +36,7 @@ end`
 `hla.AddHookServer( "Think", "printHi", function() )
     print("Hi")
 end`  
+
 
 
 ### The 'RemoveHook' function  
