@@ -1,1 +1,1 @@
-Copyright © 2016 Zenaura.zone
+© 2016 Zenaura.zone
