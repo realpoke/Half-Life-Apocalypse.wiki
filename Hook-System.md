@@ -10,8 +10,8 @@ When you are running a hook in the Serverside Environment you must add Server on
 ### The 'CreateHook' function  
 
 The create hook function has one parameter, the hook (string) which will be created.   
-`hla.CreateHookClient( <Type> )`
-`hla.CreateHookServer( <Type> )`
+`hla.CreateHookClient( <Type> )`  
+`hla.CreateHookServer( <Type> )`  
  
 
 It must be called if you want a type of hook to work. For example,   
