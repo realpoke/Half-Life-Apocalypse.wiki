@@ -5,6 +5,7 @@ The create hook function has one parameter, the hook (string) which will be crea
 `hla.CreateHook( <Hook Name> )`
 
 It must be called if you want a type of hook to work. For example,
+
 `hla.CreateHook( "Think" )`
 This would create the think hook so that you are able to use AddHook.
 
@@ -13,6 +14,7 @@ This would create the think hook so that you are able to use AddHook.
 The add hook function requires create hook to be called and has three parameters. The first two parameters are strings which is the type of hook and then the identifier for the hook. The third parameter is the function.
 
 An example of an add hook would be,
+
 `hla.AddHook( "Think", "printHi", function()
     print("Hi")
 end`
@@ -24,4 +26,5 @@ The third and final of the hooks function is the remove hook function, its purpo
 It has two parameters, type and identifier, both of these being strings.
 
 An example of a remove hook would be,
+
 `hla.RemoveHook( "Think", "printHi" )`
