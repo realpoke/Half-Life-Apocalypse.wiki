@@ -3,7 +3,7 @@
 
 The create hook function has one parameter, the hook (string) which will be created.   
 `hla.CreateHook( <Type> )`
-  
+ 
 
 It must be called if you want a type of hook to work. For example,   
 `hla.CreateHook( "Think" )`  
