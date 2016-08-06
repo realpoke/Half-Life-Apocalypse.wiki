@@ -1,4 +1,4 @@
-### Client and Server Environments
+### Clientside and Serverside Environments
 The Hook System has two environments that it is ran in, the Clientside Environment and the Serverside Environment.  
 When running a hook in the Clientside Environment you must add Client onto the end of the function name, e.g.
 `hla.CreateHookClient( <Type> )`   
