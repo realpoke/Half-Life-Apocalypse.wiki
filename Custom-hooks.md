@@ -9,4 +9,3 @@ This argument returns a integer as `1`, `2` or `3`.
    1. Is mission failed.
    2. Is mission successfully completed.
    3. Is if the players rtv'ed.
-   4. Is if warmup ended.
