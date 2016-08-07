@@ -13,4 +13,4 @@
 
 
 **Game state**
-- hla.Settings[ "GameState" ] = `integer`
+- hla.Settings[ "GameState" ] = `integer` `0:warmup, 1:restarting, 2:running, 3:changing map`
