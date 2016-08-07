@@ -9,6 +9,7 @@
 
 **Round start voting**
 - hla.Settings[ "iVoted" ] = `table`
+- hla.Settings[ "iVotedRTV" ] = `table`
 - hla.Settings[ "fProcentVote" ] = `float`
 
 
