@@ -14,9 +14,9 @@
 
 **Teams**
 - hla.Settings[ "Team1N" ] = `string`
-- hla.Settings[ "Team1C" ] = `color()`
+- hla.Settings[ "Team1C" ] = `Color()`
 - hla.Settings[ "Team2N" ] = `string`
-- hla.Settings[ "Team2C" ] = `color()`
+- hla.Settings[ "Team2C" ] = `Color()`
 
 
 **Game state**
