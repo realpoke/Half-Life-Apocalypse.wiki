@@ -25,11 +25,12 @@
 #Playermodels file variables
 
 **Name**
-`hla.PModels[ <string> ]`
+- `hla.PModels[ <string> ]`
 
 You put the name of the class where it says `<string>` as a `string`.
 
 **Model**
+
 In the table you put `model` and that needs to be equal to a `string`.
 
 This will be the model the class uses
